@@ -28,6 +28,8 @@ Note that you must open the command prompt after installing the SDK. The `dotnet
 
 Scripts may take some time to restore packages and to be compiled before being executed. After this process has been completed once the script should run much faster on subsequent executions provided the contents have not changed.
 
+If you are running the dotnet command for the first time after installing or updating the SDK you may get a welcome message. If you wait a bit the command you entered will execute.
+
 ### Passing command line parameters
 
 To pass command line parameters simply append them to the command:
