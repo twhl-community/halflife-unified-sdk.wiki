@@ -28,6 +28,13 @@ Note that you must open the command prompt after installing the SDK. The `dotnet
 
 Scripts may take some time to restore packages and to be compiled before being executed. After this process has been completed once the script should run much faster on subsequent executions provided the contents have not changed.
 
+### Passing command line parameters
+
+To pass command line parameters simply append them to the command:
+```bat
+dotnet script <script filename> --my-parameter my-value
+```
+
 ### Using scripts with Visual Studio Code
 
 Visual Studio Code can be used to edit, run and debug C# scripts.
@@ -63,4 +70,4 @@ Note that on Windows this currently creates a `launch.json` file that references
 
 Modify the contents of the file to use the global location based on environment variables instead. You can use the contents of this template file as a starting point: https://github.com/filipw/dotnet-script/blob/master/src/Dotnet.Script.Core/Templates/globaltool.launch.json.template
 
-For default generated scripts this should suffice. For scripts that require command line arguments you will need to modify the contents of the `args` array.
+For default generated scripts this should suffice. For scripts that require command line parameters you will need to modify the contents of the `args` array.
