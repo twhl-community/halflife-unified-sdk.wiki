@@ -117,9 +117,9 @@ cvar_t sk_my_variable3 = {"sk_my_variable3", "0"};
 
 3. Register all 3 cvars in `GameDLLInit`:
 ```cpp
-CVAR_REGISTER(&sk_my_variable1); // {"sk_my_variable1 ","0"};
-CVAR_REGISTER(&sk_my_variable2); // {"sk_my_variable2 ","0"};
-CVAR_REGISTER(&sk_my_variable3); // {"sk_my_variable3 ","0"};
+CVAR_REGISTER(&sk_my_variable1); // {"sk_my_variable1","0"};
+CVAR_REGISTER(&sk_my_variable2); // {"sk_my_variable2","0"};
+CVAR_REGISTER(&sk_my_variable3); // {"sk_my_variable3","0"};
 ```
 
 4. Add a variable to `skilldata_t`:
