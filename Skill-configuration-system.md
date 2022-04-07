@@ -28,20 +28,20 @@ Skill levels are:
 	{
 		"Description": "Default skill values",
 		"Variables": {
-			"sk_plr_crowbar": 10,
+			"plr_crowbar": 10,
 			// HEALTH/SUIT CHARGE DISTRIBUTION
-			"sk_suitcharger1": 75,
-			"sk_suitcharger2": 50,
-			"sk_suitcharger3": 35
+			"suitcharger1": 75,
+			"suitcharger2": 50,
+			"suitcharger3": 35
 		}
 	},
 	{
 		"Description": "Multiplayer-only skill values",
 		"Condition": "Multiplayer",
 		"Variables": {
-			"sk_suitcharger": 30,
+			"suitcharger": 30,
 			
-			"sk_plr_crowbar": 25,
+			"plr_crowbar": 25,
 		}
 	}
 ]
@@ -53,7 +53,7 @@ This configuration contains a section that defines the default values for all va
 
 To use a skill variable in code, simply get the value like this:
 ```cpp
-GetSkillFloat("sk_my_variable"sv)
+GetSkillFloat("my_variable"sv)
 ```
 
 `GetSkillFloat` is a static `CBaseEntity` method that calls `g_Skill.GetValue`. It takes a `std::string_view`, so to avoid performing unnecessary string length calculations each time the [`sv` literal](https://en.cppreference.com/w/cpp/string/basic_string_view/operator%22%22sv) is used.
@@ -71,9 +71,11 @@ Syntax: `sk_find <search_term>`
 Finds a previously defined skill variable. Partial case-sensitive matching is used to print a list of candidates.
 To get a list of all defined variables use `sk_find *`.
 
+The value of each variable will also be printed.
+
 ## sk_set
 
-Syntax: `sk_set <name> <skill_level> <value>`
+Syntax: `sk_set <name> <value>`
 
 Sets a skill variable to the given value. If the variable does not exist it will be created.
 
@@ -143,18 +145,18 @@ pev->health = gSkillData.myVariable;
 
 1. Add 1 (to set all 3 at once) or 3 lines to `cfg/skill.json`:
 ```js
-"sk_my_variable": 10
+"my_variable": 10
 ```
 
 or
 
 ```js
-"sk_my_variable1": 10,
-"sk_my_variable2": 10,
-"sk_my_variable3": 10
+"my_variable1": 10,
+"my_variable2": 10,
+"my_variable3": 10
 ```
 
 2. Use the variable in your code:
 ```cpp
-pev->health = GetSkillFloat("sk_my_variable"sv);
+pev->health = GetSkillFloat("my_variable"sv);
 ```
