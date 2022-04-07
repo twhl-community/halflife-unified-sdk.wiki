@@ -4,6 +4,8 @@ This page lists all changes made since the last release in the current developme
 
 TODO: add all changes here
 
+* Upload compiled binaries to archive in GitHub Actions (compiled binaries available for 90 days after automatic build finishes) [#306](https://github.com/SamVanheer/halflife-unified-sdk/pull/306) (Thanks SmileyAG)
+
 # Notes
 
 * ChangeSchedule workaround from Opposing Force has not been added because the bug this works around was fixed.
