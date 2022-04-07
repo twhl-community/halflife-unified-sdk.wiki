@@ -41,7 +41,7 @@ Skill levels are:
 		"Variables": {
 			"suitcharger": 30,
 			
-			"plr_crowbar": 25,
+			"plr_crowbar": 25
 		}
 	}
 ]
