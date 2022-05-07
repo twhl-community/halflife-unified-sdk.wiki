@@ -5,6 +5,8 @@ This page lists all changes made since the last release in the current developme
 TODO: add all changes here
 
 * Upload compiled binaries to archive in GitHub Actions (compiled binaries available for 90 days after automatic build finishes) [#306](https://github.com/SamVanheer/halflife-unified-sdk/pull/306) (Thanks SmileyAG)
+* Removed duplicate conditions in zombie and gonome code. [#308](https://github.com/SamVanheer/halflife-unified-sdk/pull/308)
+* item_generic: added spawnflag to make a entity solid and based on mins/maxs [#307](https://github.com/SamVanheer/halflife-unified-sdk/pull/307) and [#300](https://github.com/SamVanheer/halflife-unified-sdk/issues/300) (Thanks SmileyAG)
 
 # Notes
 
