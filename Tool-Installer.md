@@ -27,7 +27,7 @@ The mod directory should point to your local copy of the [mod installation](http
 
 You can optionally provide `--dry-run` to see which files would be copied without actually making any changes.
 
-It is recommended to use a script to pass the arguments automatically. For example, using a batch file placed in the directory containing the assets repository:
+It is recommended to use a script to pass the arguments automatically. For example, using a batch file placed in the directory containing the game installation (typically `Half-Life`):
 ```bat
 dotnet "path/to/HalfLife.UnifiedSdk.Installer.dll"^
 	--mod-directory "C:/Program Files (x86)/Steam/steamapps/common/Half-Life/hlu"
