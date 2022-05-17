@@ -23,12 +23,12 @@ See [Setting up the .NET SDK](https://github.com/SamVanheer/halflife-unified-sdk
 
 ```
 dotnet "path/to/HalfLife.UnifiedSdk.Packager.dll"
---game-directory "path/to/half-life/unified/sdk/mod"
+--mod-directory "path/to/half-life/unified/sdk/mod"
 --package-manifest "path/to/PackageManifest.json"
 --package-name "PackagePrefix"
 [--verbose]
 ```
-The game directory should point to your local copy of the [game installation](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Installation-instructions).
+The mod directory should point to your local copy of the [mod installation](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Installation-instructions).
 
 The package manifest should point to the package manifest file contained in the game installation.
 
@@ -39,7 +39,7 @@ You can optionally specify `--verbose` to get additional log output to see which
 It is recommended to use a script to pass the arguments automatically. For example, using a batch file placed in the directory containing the game installation (typically `Half-Life`):
 ```bat
 dotnet "path/to/HalfLife.UnifiedSdk.Packager.dll"^
-	--game-directory "hlu"^
+	--mod-directory "hlu"^
 	--package-manifest "hlu/installer/PackageManifest.json"^
 	--package-name "HalfLifeUnified-Game"^
 	--verbose
