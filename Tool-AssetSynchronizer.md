@@ -4,7 +4,7 @@ This tool is part of the tools package available here: https://github.com/SamVan
 
 # Purpose
 
-When executed this tool copies any files that are different from the assets repository to the game installation.
+When executed this tool copies any files that are different from the assets repository to the mod installation.
 While active it monitors the files and copies them automatically on change, creation or rename.
 
 Files are not deleted from the destination directory.
@@ -22,13 +22,13 @@ See [Setting up the .NET SDK](https://github.com/SamVanheer/halflife-unified-sdk
 ```
 dotnet "path/to/HalfLife.UnifiedSdk.AssetSynchronizer.dll"
 --assets-directory "path/to/assets/repository"
---game-directory "path/to/half-life/unified/sdk/mod"
+--mod-directory "path/to/half-life/unified/sdk/mod"
 --asset-manifest "path/to/AssetManifest.json"
 ```
 
 The assets directory should point to your local copy of the [assets repository](https://github.com/SamVanheer/halflife-unified-sdk-assets).
 
-The game directory should point to your local copy of the [game installation](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Installation-instructions).
+The mod directory should point to your local copy of the [mod installation](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Installation-instructions).
 
 The asset manifest should point to the asset manifest file contained in the assets repository.
 
@@ -36,7 +36,7 @@ It is recommended to use a script to pass the arguments automatically. For examp
 ```bat
 dotnet "path/to/HalfLife.UnifiedSdk.AssetSynchronizer.dll"^
 	--assets-directory "halflife-unified-sdk-assets"^
-	--game-directory "C:/Program Files (x86)/Steam/steamapps/common/Half-Life/hlu"^
+	--mod-directory "C:/Program Files (x86)/Steam/steamapps/common/Half-Life/hlu"^
 	--asset-manifest "halflife-unified-sdk-assets/AssetManifest.json"
 ```
 
