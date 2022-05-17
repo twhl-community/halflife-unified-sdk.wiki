@@ -11,5 +11,7 @@
     * [Setting up and using dotnet script](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Setting-up-and-using-dotnet-script)
     * [Asset source files](https://github.com/SamVanheer/halflife-unified-sdk-assets)
     * [C# tools source code](https://github.com/SamVanheer/HalfLife.UnifiedSdk-CSharp)
+* Tools
+    * [AssetSynchronizer](https://github.com/SamVanheer/halflife-unified-sdk/wiki/tool-AssetSynchronizer)
 * Features
     * [Skill configuration system](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Skill-configuration-system)
