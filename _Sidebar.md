@@ -13,6 +13,7 @@
     * [C# tools source code](https://github.com/SamVanheer/HalfLife.UnifiedSdk-CSharp)
 * Tools
     * [AssetSynchronizer](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Tool-AssetSynchronizer)
+    * [MapUpgrader](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Tool-MapUpgrader)
     * [Packager](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Tool-Packager)
     * [Installer](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Tool-Installer)
 * Features
