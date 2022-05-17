@@ -16,6 +16,8 @@ Backwards compatibility with WON and older versions of Steam Half-Life is not su
 
 Placing Unified SDK game dlls in vanilla installations is not supported.
 
+AMXMod is not supported. The changes made to the source code render it incompatible with various parts of its hooking systems.
+
 ## Deathmatch Classic and Ricochet
 
 The source code for Deathmatch Classic and Ricochet is in the original Half-Life SDK. The purpose of this SDK is to provide updated versions only for Half-Life and its expansion packs, so the source code for these mods has been removed.
