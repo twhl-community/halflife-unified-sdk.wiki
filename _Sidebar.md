@@ -12,6 +12,6 @@
     * [Asset source files](https://github.com/SamVanheer/halflife-unified-sdk-assets)
     * [C# tools source code](https://github.com/SamVanheer/HalfLife.UnifiedSdk-CSharp)
 * Tools
-    * [AssetSynchronizer](https://github.com/SamVanheer/halflife-unified-sdk/wiki/tool-AssetSynchronizer)
+    * [AssetSynchronizer](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Tool-AssetSynchronizer)
 * Features
     * [Skill configuration system](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Skill-configuration-system)
