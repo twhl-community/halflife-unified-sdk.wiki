@@ -6,9 +6,7 @@ This page describes how to install this tool and use it.
 
 Before you can install dotnet script itself you will need to install the .NET SDK. .NET 6.0 or newer is needed to run the tool and the scripts and packages used by existing scripts.
 
-You can download the SDK here: https://dotnet.microsoft.com/en-us/download
-
-Install the SDK using the provided installer.
+See [Setting up the .NET SDK](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Setting-up-the-.NET-SDK)
 
 ## Install dotnet script
 
