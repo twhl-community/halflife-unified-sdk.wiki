@@ -14,5 +14,6 @@
 * Tools
     * [AssetSynchronizer](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Tool-AssetSynchronizer)
     * [Packager](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Tool-Packager)
+    * [Installer](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Tool-Installer)
 * Features
     * [Skill configuration system](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Skill-configuration-system)
