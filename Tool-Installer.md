@@ -1,0 +1,40 @@
+The Installer tool is used to copy, convert and upgrade Half-Life game assets for a mod installation.
+
+This tool is part of the tools package available here: https://github.com/SamVanheer/HalfLife.UnifiedSdk-CSharp/releases
+
+# Purpose
+
+When executed this tool copies, converts and upgrades Half-Life game assets for a mod installation.
+This will copy campaign and training maps and apply any necessary upgrades and bug fixes.
+
+# Prerequisites
+
+## Install the .NET SDK
+
+See [Setting up the .NET SDK](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Setting-up-the-.NET-SDK)
+
+# Usage
+
+## Command line
+
+```
+dotnet "path/to/HalfLife.UnifiedSdk.Installer.dll"
+--game-directory "path/to/half-life/unified/sdk/mod"
+[--dry-run]
+```
+
+The game directory should point to your local copy of the [game installation](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Installation-instructions).
+
+You can optionally provide `--dry-run` to see which files would be copied without actually making any changes.
+
+It is recommended to use a script to pass the arguments automatically. For example, using a batch file placed in the directory containing the assets repository:
+```bat
+dotnet "path/to/HalfLife.UnifiedSdk.Installer.dll"^
+	--game-directory "C:/Program Files (x86)/Steam/steamapps/common/Half-Life/hlu"
+```
+
+You can then execute the batch file without having to provide the arguments every time.
+
+# Error reporting
+
+If any errors occur the tool will log it to the console and stop execution.
