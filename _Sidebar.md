@@ -1,0 +1,12 @@
+* [Home (read me first!)](https://github.com/SamVanheer/halflife-unified-sdk/wiki)
+* Player resources
+    * [Changelog](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Changelog)
+        * [Development changelog](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Dev-changelog)
+    * [Releases](https://github.com/SamVanheer/halflife-unified-sdk/releases)
+    * [Installation instructions](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Installation-instructions)
+* Developer resources
+    * [Source Code](https://github.com/SamVanheer/halflife-unified-sdk)
+    * [Setting up the source code](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Setting-up-the-source-code)
+    * [Setting up Visual Studio Code to edit PowerShell scripts](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Setting-up-Visual-Studio-Code-to-edit-PowerShell-scripts)
+    * [Setting up and using dotnet script](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Setting-up-and-using-dotnet-script)
+    * [Skill configuration system](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Skill-configuration-system)
