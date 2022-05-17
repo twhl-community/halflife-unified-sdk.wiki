@@ -20,13 +20,16 @@ See [Setting up the .NET SDK](https://github.com/SamVanheer/halflife-unified-sdk
 ## Command line
 
 ```
-dotnet "path/to/HalfLife.UnifiedSdk.AssetSynchronizer.dll" --assets-directory "path/to/assets/repository"
+dotnet "path/to/HalfLife.UnifiedSdk.AssetSynchronizer.dll"
+--assets-directory "path/to/assets/repository"
 --game-directory "path/to/half-life/unified/sdk/mod"
 --asset-manifest "path/to/AssetManifest.json"
 ```
 
 The assets directory should point to your local copy of the [assets repository](https://github.com/SamVanheer/halflife-unified-sdk-assets).
+
 The game directory should point to your local copy of the [game installation](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Installation-instructions).
+
 The asset manifest should point to the asset manifest file contained in the assets repository.
 
 It is recommended to use a script to pass the arguments automatically. For example, using a batch file placed in the directory containing the assets repository:
