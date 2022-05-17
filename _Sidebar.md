@@ -9,4 +9,5 @@
     * [Setting up the source code](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Setting-up-the-source-code)
     * [Setting up Visual Studio Code to edit PowerShell scripts](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Setting-up-Visual-Studio-Code-to-edit-PowerShell-scripts)
     * [Setting up and using dotnet script](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Setting-up-and-using-dotnet-script)
+* Features
     * [Skill configuration system](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Skill-configuration-system)
