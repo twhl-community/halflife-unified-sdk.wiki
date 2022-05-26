@@ -1,6 +1,6 @@
 The Installer tool is used to copy, convert and upgrade Half-Life game assets for a mod installation.
 
-This tool is part of the tools package available here: https://github.com/SamVanheer/HalfLife.UnifiedSdk-CSharp/releases
+This tool is included in the `hlu/tools` directory in the game installation package available here: https://github.com/SamVanheer/halflife-unified-sdk/releases
 
 # Purpose
 
