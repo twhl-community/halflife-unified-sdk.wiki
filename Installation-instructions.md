@@ -1,7 +1,3 @@
-## Prerequisites
-
-The Half-Life Unified SDK is currently available only on Windows. The system requirements are mostly the same as Half-Life itself, but you will need Windows 7 or newer to run it.
-
 ## Installing Half-Life Unified SDK
 
 1. Download the latest version from the [[Releases|https://github.com/SamVanheer/halflife-unified-sdk/releases]] page.
