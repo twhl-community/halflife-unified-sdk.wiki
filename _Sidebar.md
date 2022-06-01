@@ -16,5 +16,7 @@
     * [MapUpgrader](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Tool-MapUpgrader)
     * [Packager](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Tool-Packager)
     * [Installer](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Tool-Installer)
+* Scripts
+    * [MapCfgGenerator](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Script-MapCfgGenerator)
 * Features
     * [Skill configuration system](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Skill-configuration-system)
