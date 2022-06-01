@@ -2,15 +2,13 @@
 
 The Half-Life Unified SDK is currently available only on Windows. The system requirements are mostly the same as Half-Life itself, but you will need Windows 7 or newer to run it.
 
-## Installing Half-Life Unified SDK
+## Installing Half-Life Unified SD
 
-TODO: Bundle the redist with new releases.
+1. Download the latest version from the [[Releases|https://github.com/SamVanheer/halflife-unified-sdk/releases]] page.
 
-1. Install the Visual Studio 2019 re-distributable. You can find it [[here|https://support.microsoft.com/en-us/topic/the-latest-supported-visual-c-downloads-2647da03-1eea-4433-9aff-95f26a218cc0]]. Make sure to install the x86 version. The re-distributable for 2019 is also used for several other versions, this should be noted on the download page.
+2. Extract the archive to your Half-Life directory. It should place a directory called `hlu` in the `Half-Life` directory.
 
-2. Download the latest version from the [[Releases|https://github.com/SamVanheer/halflife-unified-sdk/releases]] page.
-
-3. Extract the archive to your Half-Life directory. It should place a directory called `hlu` in the `Half-Life` directory.
+3. Install the Visual Studio 2019 re-distributable. You can find it in the `hlu/redist` directory.
 
 4. Run the [[Installer|Tool-Installer]] tool:
 ```bat
