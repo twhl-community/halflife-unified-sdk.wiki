@@ -9,6 +9,8 @@ While active it monitors the files and copies them automatically on change, crea
 
 Files are not deleted from the destination directory.
 
+Note: make sure to make regular backups of your files. This tool can and will overwrite files without warning, and you will not be able to recover the file's previous contents.
+
 # Prerequisites
 
 ## Install the .NET SDK
