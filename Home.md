@@ -10,6 +10,10 @@ The goal of the Unified SDK is to allow modders to make mods based on these game
 
 Only the latest Steam version of Half-Life is supported. For the Opposing Force and Blue Shift campaigns and multiplayer you will need to own the games and have them installed to use their maps. All other assets are permitted by Valve to be used in mods and are included in the mod installation.
 
+## Installing the mod
+
+See [Installation instructions](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Installation-instructions)
+
 ## Getting started with the Unified SDK
 
 See [Getting started with the Unified SDK](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Getting-started-with-the-Unified-SDK)
