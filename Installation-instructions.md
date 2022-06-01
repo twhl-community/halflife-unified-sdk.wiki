@@ -17,3 +17,11 @@ dotnet "hlu/tools/HalfLife.UnifiedSdk.Installer.dll" --mod-directory hlu
 ## Running the game
 
 You can run the game by either running it through Steam or by launching Half-Life with the command-line parameter `-game hlu`.
+
+## Development builds
+
+Development builds can be downloaded from the [Github Actions artifacts section of each run](https://github.com/SamVanheer/halflife-unified-sdk/actions).
+
+These builds are available for up to 90 days after the run has finished.
+
+Note that development builds are work-in-progress builds and likely to be unstable and buggy.
