@@ -12,11 +12,7 @@ Only the latest Steam version of Half-Life is supported. For the Opposing Force 
 
 The system requirements are mostly the same as Half-Life itself, but for Windows users you will need Windows 7 or newer to run it.
 
-The Half-Life Unified SDK mod installation is currently available only on Windows, but development builds can be downloaded from the [Github Actions artifacts section of each run](https://github.com/SamVanheer/halflife-unified-sdk/actions).
-
-These builds are available for up to 90 days after the run has finished.
-
-Note that development builds are work-in-progress builds and likely to be unstable and buggy.
+The Half-Life Unified SDK mod installation is currently available only on Windows.
 
 ## Installing the mod
 
