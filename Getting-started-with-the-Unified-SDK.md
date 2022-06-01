@@ -30,7 +30,9 @@ Follow these steps to set up the source code:
 
 # Launching your mod through Steam
 
-In order to have the game appear in the Steam game list you will have to add a `liblist.gam` file. This file is included with mod installations, but you can also create one easily by copying it from the `valve` mod directory and changing settings as needed. Change the `game` value to change the display name.
+In order to have the game appear in the Steam game list you will have to add a `liblist.gam` file. This file is included with the SDK and is automatically copied to the mod directory.
+
+When creating a new mod, change the `game` value to change the display name for your mod. This will be used in Steam and as the window title for the game.
 
 # Development process
 
