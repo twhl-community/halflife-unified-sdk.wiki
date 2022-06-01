@@ -10,7 +10,7 @@ Tools and scripts are written in C# so you will need to have an understanding of
 
 # Overall project structure
 
-The source code for the mod SDK is in [this repository](https://github.com/SamVanheer/halflife-unified-sdk). This also includes the source code for the original tools included with the Half-Life SDK as well as `delta.lst` which is used to configure networking settings for the mod.
+The source code for the mod SDK is in [this repository](https://github.com/SamVanheer/halflife-unified-sdk). This also includes the source code for the original tools included with the Half-Life SDK as well as `delta.lst` which is used to configure networking settings for the mod. `liblist.gam` is also included.
 
 Mod installations are available on the releases page of this repository.
 
