@@ -99,8 +99,9 @@ Reloads the configuration file. Changes will take effect immediately except in t
 
 # Skill2Json
 
-The `Skill2Json` tool converts original Half-Life `skill.cfg` files to the Unified SDK `skill.json` format.
-You can find this tool as well as instructions on using it here: https://github.com/SamVanheer/HalfLife.UnifiedSdk-CSharp
+The `Skill2Json` tool converts original Half-Life `skill.cfg` files to the Unified SDK `skill.json` format. You can find this tool in the mod installation's `tools` directory.
+
+Usage: `dotnet path/to/HalfLife.UnifiedSdk.Json.dll <filename> [--output-filename <output-filename>]`
 
 # Comparison: old versus new
 
