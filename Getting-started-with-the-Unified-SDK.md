@@ -40,7 +40,9 @@ It is recommended to leave the name as is.
 
 # Launching your mod through Steam
 
-In order to have the game appear in the Steam game list you will have to add a `liblist.gam` file. This file is included with the SDK and is automatically copied to the mod directory.
+In order to have the game appear in the Steam game list you will have to add a `liblist.gam` file.
+
+The SDK includes `liblist.gam`, located in the `config` directory and named `liblist.gam.in`. This file is a template used to generate the actual file which is copied to the mod directory when you build the `INSTALL` target.
 
 When creating a new mod, change the `game` value to change the display name for your mod. This will be used in Steam and as the window title for the game.
 
