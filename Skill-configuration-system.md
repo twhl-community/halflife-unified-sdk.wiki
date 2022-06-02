@@ -8,6 +8,8 @@ The skill system uses the logger named `skill`.
 
 Sections are applied in the order that they are listed. Sections with a condition are applied only if the condition evaluates true.
 
+See [[conditional evaluation|Angelscript-scripting-support#conditional-evaluation]] for more information about conditional inclusion.
+
 Variables are a set of key-value pairs.
 
 Keys must contain only alphabetical (upper and lowercase) and underscore characters. Numbers are allowed, but not at the start and end of the name.
