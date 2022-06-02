@@ -24,3 +24,4 @@
     * [[Console command system|Console-command-system]]
     * [[Game configuration system|Game-configuration-system]]
     * [[Skill configuration system|Skill-configuration-system]]
+    * [[Replacement map system|Replacement-map-system]]
