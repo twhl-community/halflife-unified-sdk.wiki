@@ -1,4 +1,4 @@
-**Note**: The Unified SDK is still in development and not ready for use beyond alpha testing and feedback.
+# **Note**: The Unified SDK is still in development and not ready for use beyond alpha testing and feedback.
 
 # Prerequisite knowledge
 
