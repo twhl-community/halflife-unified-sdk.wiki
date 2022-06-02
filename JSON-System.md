@@ -4,6 +4,8 @@ The Half-Life Unified SDK uses JSON for configuration files.
 
 While not officially supported, various JSON parsers support comments so single line comments are used in these files.
 
+All JSON configuration files must use UTF8 encoding.
+
 The JSON system uses the logger named `json`.
 
 # Parse error reporting
