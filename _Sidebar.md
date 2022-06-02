@@ -21,5 +21,6 @@
 * Features
     * [[Logging system|Logging-system]]
     * [[JSON system|JSON-System]]
+    * [[Console command system|Console-command-system]]
     * [[Game configuration system|Game-configuration-system]]
     * [[Skill configuration system|Skill-configuration-system]]
