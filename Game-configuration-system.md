@@ -14,6 +14,8 @@ Sections are applied in the order that they are listed. Sections with a conditio
 
 You can have both a set of includes and a set of sections.
 
+See [[conditional evaluation|Angelscript-scripting-support#conditional-evaluation]] for more information about conditional inclusion.
+
 # Types of files
 
 There are 3 types of game configuration files:
