@@ -102,6 +102,10 @@ Available in server and map configuration files.
 | --- | --- | --- |
 | FileName | string | Relative path to the replacement file |
 
+### See Also
+
+* [[Replacement map system|Replacement-map-system]]
+
 ## HudColor
 
 This section is used to specify a custom hud color for players to use.
