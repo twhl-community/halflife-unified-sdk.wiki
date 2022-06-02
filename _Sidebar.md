@@ -19,4 +19,5 @@
 * Scripts
     * [MapCfgGenerator](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Script-MapCfgGenerator)
 * Features
+    * [Game configuration system](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Game-configuration-system)
     * [Skill configuration system](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Skill-configuration-system)
