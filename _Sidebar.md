@@ -25,3 +25,4 @@
     * [[Game configuration system|Game-configuration-system]]
     * [[Skill configuration system|Skill-configuration-system]]
     * [[Replacement map system|Replacement-map-system]]
+    * [[Angelscript scripting support|Angelscript-scripting-support]]
