@@ -1,5 +1,7 @@
 The Half-Life Unified SDK uses a new JSON-based skill configuration file which replaces Half-Life's cfg-based version.
 
+The skill system uses the logger named `skill`.
+
 # Configuration file syntax
 
 `skill.json` consists of an array of sections containing an optional description, optional condition, and a set of variables.
