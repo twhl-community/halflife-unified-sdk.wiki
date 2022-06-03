@@ -11,7 +11,7 @@ This will copy campaign and training maps and apply any necessary upgrades and b
 
 ## Install the .NET SDK
 
-See [Setting up the .NET SDK](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Setting-up-the-.NET-SDK)
+See [[Setting up the .NET SDK|Setting-up-the-.NET-SDK]]
 
 # Usage
 
@@ -23,7 +23,7 @@ dotnet "path/to/HalfLife.UnifiedSdk.Installer.dll"
 [--dry-run]
 ```
 
-The mod directory should point to your local copy of the [mod installation](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Installation-instructions).
+The mod directory should point to your local copy of the [[mod installation|Installation-instructions]].
 
 You can optionally provide `--dry-run` to see which files would be copied without actually making any changes.
 
