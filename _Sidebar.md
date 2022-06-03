@@ -19,6 +19,7 @@
 * Scripts
     * [[MapCfgGenerator|Script-MapCfgGenerator]]
 * Features
+    * [[String pool|String-pool]]
     * [[Logging system|Logging-system]]
     * [[JSON system|JSON-System]]
     * [[Console command system|Console-command-system]]
