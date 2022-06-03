@@ -25,7 +25,7 @@ Go to `File->Open Folder...` and open the `scripts` directory in the mod directo
 With the `scripts` directory open in VS Code, open the `Run and Debug` tab using the menu on the left side of the window. Click the `create a launch.json file` button to create a default configuration file. VS Code will now open a drop-down menu. Select the option `Launch Current File`.
 
 VS Code will open the newly created configuration file. It should look something like this:
-```json
+```jsonc
 {
     // Use IntelliSense to learn about possible attributes.
     // Hover to view descriptions of existing attributes.
@@ -44,7 +44,7 @@ VS Code will open the newly created configuration file. It should look something
 ```
 
 Modify it by adding a new key:
-```json
+```jsonc
 {
     // Use IntelliSense to learn about possible attributes.
     // Hover to view descriptions of existing attributes.
