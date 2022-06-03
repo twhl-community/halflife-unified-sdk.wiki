@@ -15,7 +15,7 @@ Files are not deleted from the destination directory.
 
 ## Install the .NET SDK
 
-See [Setting up the .NET SDK](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Setting-up-the-.NET-SDK)
+See [[Setting up the .NET SDK|Setting-up-the-.NET-SDK]]
 
 # Usage
 
@@ -30,7 +30,7 @@ dotnet "path/to/HalfLife.UnifiedSdk.AssetSynchronizer.dll"
 
 The assets directory should point to your local copy of the [assets repository](https://github.com/SamVanheer/halflife-unified-sdk-assets).
 
-The mod directory should point to your local copy of the [mod installation](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Installation-instructions).
+The mod directory should point to your local copy of the [[mod installation|Installation-instructions]].
 
 The asset manifest should point to the asset manifest file contained in the assets repository.
 
