@@ -28,7 +28,7 @@ dotnet "path/to/HalfLife.UnifiedSdk.Packager.dll"
 --package-name "PackagePrefix"
 [--verbose]
 ```
-The mod directory should point to your local copy of the [[mod installation|https://github.com/SamVanheer/halflife-unified-sdk/wiki/Installation-instructions]].
+The mod directory should point to your local copy of the [[mod installation|Installation-instructions]].
 
 The package manifest should point to the package manifest file contained in the game installation.
 
