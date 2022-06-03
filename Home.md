@@ -16,14 +16,6 @@ The system requirements are mostly the same as Half-Life itself, but for Windows
 
 The Half-Life Unified SDK mod installation is currently available only on Windows.
 
-## Installing the mod
-
-See [Installation instructions](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Installation-instructions)
-
-## Getting started with the Unified SDK
-
-See [Getting started with the Unified SDK](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Getting-started-with-the-Unified-SDK)
-
 ## What isn't supported
 
 Backwards compatibility with WON and older versions of Steam Half-Life is not supported. Xash isn't supported. You cannot use the Unified SDK's client to play on vanilla servers, you also cannot use vanilla clients to play on Unified SDK servers.
@@ -31,6 +23,14 @@ Backwards compatibility with WON and older versions of Steam Half-Life is not su
 Placing Unified SDK game dlls in vanilla installations is not supported.
 
 AMXMod is not supported. The changes made to the source code render it incompatible with various parts of its hooking systems.
+
+## Installing the mod
+
+See [Installation instructions](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Installation-instructions)
+
+## Getting started with the Unified SDK
+
+See [Getting started with the Unified SDK](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Getting-started-with-the-Unified-SDK)
 
 ## Deathmatch Classic and Ricochet
 
