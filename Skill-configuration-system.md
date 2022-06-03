@@ -27,7 +27,7 @@ Skill levels are:
 
 ## Example
 
-```js
+```jsonc
 [
 	{
 		"Description": "Default skill values",
@@ -154,13 +154,13 @@ pev->health = gSkillData.myVariable;
 ## The new system
 
 1. Add 1 (to set all 3 at once) or 3 lines to `cfg/skill.json`:
-```js
+```jsonc
 "my_variable": 10
 ```
 
 or
 
-```js
+```jsonc
 "my_variable1": 10,
 "my_variable2": 10,
 "my_variable3": 10
