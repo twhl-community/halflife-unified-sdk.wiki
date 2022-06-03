@@ -10,7 +10,7 @@ When executed this script generates a set of JSON files in the specified directo
 
 ## Install dotnet script
 
-See [Setting up and using dotnet script](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Setting-up-and-using-dotnet-script)
+See [[Setting up and using dotnet script|Setting-up-and-using-dotnet-script]]
 
 # Usage
 
