@@ -26,11 +26,11 @@ AMXMod is not supported. The changes made to the source code render it incompati
 
 ## Installing the mod
 
-See [Installation instructions](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Installation-instructions)
+See [[Installation instructions|Installation-instructions]]
 
 ## Getting started with the Unified SDK
 
-See [Getting started with the Unified SDK](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Getting-started-with-the-Unified-SDK)
+See [[Getting started with the Unified SDK|Getting-started-with-the-Unified-SDK]]
 
 ## Deathmatch Classic and Ricochet
 
