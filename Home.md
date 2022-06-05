@@ -22,7 +22,7 @@ Backwards compatibility with WON and older versions of Steam Half-Life is not su
 
 Placing Unified SDK game dlls in vanilla installations is not supported.
 
-AMXMod is not supported. The changes made to the source code render it incompatible with various parts of its hooking systems.
+Metamod and AMXMod are not supported. The changes made to the source code render it incompatible with various parts of their hooking systems.
 
 ## Installing the mod
 
