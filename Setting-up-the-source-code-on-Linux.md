@@ -53,13 +53,19 @@ Let's go over the parameters we'll need to set up to generate the project files.
 A few variables need to be set to build and install the mod libraries:
 * `CMAKE_INSTALL_PREFIX`: This is a CMake variable used to define where files are installed to. For this project it should be set to your mod directory, e.g. `/home/<username>/.steam/steam/steamapps/common/Half-Life/halflife-updated-cmake`.
 * `HLDS_DIRECTORY`: If you want to run a dedicated server side by side with a client then you can set this variable to the location containing `hlds_linux`. The mod libraries will be copied to this location.
+* `CMAKE_TOOLCHAIN_FILE`: Specifies the path to a toolchain file used for cross-compiling a 32 bit program on a 64 bit architecture.
 
 Run CMake with the following command-line, replacing paths as needed for your specific game installation and mod:
 
 `cmake -D CMAKE_INSTALL_PREFIX="/home/<username>/.steam/steam/steamapps/common/Half-Life/halflife-updated-cmake" -S '/path/to/source/code' -B '/path/to/build/directory' 
 `
 
+If you are on a 64 bit architecture then you will also need to add this:
+`-DCMAKE_TOOLCHAIN_FILE="path/to/source/code/cmake/LinuxToolchain.cmake"`
+
 This will configure and generate the project build files.
+
+See this page for more information about cross-compiling: https://cmake.org/cmake/help/latest/manual/cmake-toolchains.7.html#cross-compiling
 
 # Building the projects
 
