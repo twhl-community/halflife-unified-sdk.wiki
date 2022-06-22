@@ -130,6 +130,7 @@ You can set up the game for debugging by using these optional variables to provi
 * `HalfLife_ENABLE_CHEATS`: If set, cheats will be enabled on startup
 * `HalfLife_DEVELOPER_LEVEL`: Sets the developer level to the given setting. Higher levels enable more console output and turn some runtime warnings into fatal errors
 * `HalfLife_ADDITIONAL_COMMAND_ARGUMENTS`: Any additional command line arguments you require can be added here, for example to load the game into the map `c2a5` on startup you can add `+map c2a5`
+* `HalfLife_RELEASE_TYPE`: The type of release you want to build. This is used solely for in-game diagnostics messages and display and does not affect the source code in any way.
 
 Once all variables have been set, click the `Generate` button to generate the project files.
 
