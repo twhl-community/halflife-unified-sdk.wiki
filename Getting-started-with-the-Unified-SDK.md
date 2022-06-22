@@ -23,20 +23,14 @@ The source code for tools written in C# are stored in the [HalfLife.UnifiedSdk-C
 The tools are included with mod installations.
 
 # Setting up the source code
-Follow these steps to set up the source code:
 
-* [[For Windows developers|Setting-up-the-source-code-on-Windows]]
-* [[For Linux developers|Setting-up-the-source-code-on-Linux]]
+See [[Setting up the source code|Setting-up-the-source-code]]
 
 # Server library name
 
 Historically the name of a mod's server library defaults to `hl` because this is what it is called for Half-Life. Some games and mods change the name to match the game name and others change it to just `server`.
 
-To keep things simple the name has been changed to `server`, but the option to rename it is available. The root `CMakeLists.txt` file has a variable `HalfLife_SERVER_LIB_NAME` that controls this.
-
-As noted in the comments you will need to manually update the Github Actions workflow file to match the name.
-
-It is recommended to leave the name as is.
+To keep things simple the name has been changed to `server`.
 
 # Launching your mod through Steam
 
