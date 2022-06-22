@@ -19,6 +19,7 @@
 * Scripts
     * [[MapCfgGenerator|Script-MapCfgGenerator]]
 * Features
+    * [[Hud Project info|Hud-Project-info]]
     * [[String pool|String-pool]]
     * [[Logging system|Logging-system]]
     * [[JSON system|JSON-System]]
