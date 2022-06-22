@@ -18,10 +18,14 @@ dotnet "hlu/tools/HalfLife.UnifiedSdk.Installer.dll" --mod-directory hlu
 
 You can run the game by either running it through Steam or by launching Half-Life with the command-line parameter `-game hlu`.
 
-## Development builds
+## Project info text
 
-Development builds can be downloaded from the [Github Actions artifacts section of each run](https://github.com/SamVanheer/halflife-unified-sdk/actions).
+You may see project info text overlaid on the screen while playing. See [[Hud Project info|https://github.com/SamVanheer/halflife-unified-sdk/wiki/Hud-Project-info]] for more information.
+
+## Alpha builds
+
+Alpha builds can be downloaded from the [Github Actions artifacts section of each run](https://github.com/SamVanheer/halflife-unified-sdk/actions).
 
 These builds are available for up to 90 days after the run has finished.
 
-Note that development builds are work-in-progress builds and likely to be unstable and buggy.
+Note that alpha builds are work-in-progress builds and likely to be unstable and buggy.
