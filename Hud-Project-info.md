@@ -1,0 +1,28 @@
+The hud has a new element called project info.
+
+This element draws project information on the hud:
+
+<a href="https://i.imgur.com/7CqzMka.png">
+<img src="https://i.imgur.com/7CqzMka.png" width="800">
+</a>
+
+This hud element is drawn if the `cl_showprojectinfo` is set to `1`. A mod built with `HalfLife_RELEASE_TYPE` set to `Alpha` will automatically have this element turned on to make it clear to players that this is an alpha build, as well as to more easily capture relevant information in screenshots and videos.
+
+> **Note**
+> If you are playing an alpha build, please do not turn off this information if you are reporting issues. This information is required to help identify problems.
+
+Detailed information:
+
+| Name | Purpose |
+| --- | --- |
+| Build type | The CMake build type. One of Debug, MinSizeRel, Release, RelWithDebInfo |
+| Release type | The `HalfLife_RELEASE_TYPE` value set by the developer. One of Alpha, Beta, Release |
+| Version | The mod version, as defined in the CMake `project` call in the root CMakeLists.txt file |
+| Branch | The Git branch that this build was made from |
+| Tag | The last Git tag in this Git branch that the build was made from. If there are no tags this will read `None`, if the build was made by Continuous Integration it will read `CI build` |
+| Commit Hash | The Git commit hash that the build was made from |
+
+Information pertaining to the client and server is provided for both.
+
+If the client and server versions do not match an additional line will read: `Warning: Client and server versions do not match`
+If the client and server commit hashes do not match an additional line will read: `Warning: Client and server builds do not match`
