@@ -60,7 +60,7 @@ You should now see new variables marked red:
 
 Modify the `CMAKE_INSTALL_PREFIX` variable to point to your mod directory, e.g. `C:/Program Files (x86)/Steam/steamapps/common/Half-Life/halflife-updated-cmake`.
 
-If you want to launch a dedicated server through Visual Studio you will need to point the `HalfLife_HLDS_DIRECTORY` variable to the directory that contains `hlds.exe`.
+If you want to launch a dedicated server through Visual Studio you will need to point the `HalfLife_HLDS_DIRECTORY` variable to the directory that contains `hlds.exe`/`hlds_linux`.
 
 You can set up the game for debugging by using these optional variables to provide command line arguments to the game:
 * `HalfLife_ENABLE_CONSOLE`: If set, the console will be enabled on startup
