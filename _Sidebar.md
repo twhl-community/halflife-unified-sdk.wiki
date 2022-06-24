@@ -6,6 +6,7 @@
     * [Installation instructions](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Installation-instructions)
 * Developer resources
     * [Getting started with the Unified SDK](https://github.com/SamVanheer/halflife-unified-sdk/wiki/Getting-started-with-the-Unified-SDK)
+        * [[Setting up the source code|Setting-up-the-source-code]]
     * [SDK Source Code](https://github.com/SamVanheer/halflife-unified-sdk)
     * [Asset source files](https://github.com/SamVanheer/halflife-unified-sdk-assets)
     * [C# tools source code](https://github.com/SamVanheer/HalfLife.UnifiedSdk-CSharp)
