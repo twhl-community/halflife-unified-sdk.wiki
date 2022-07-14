@@ -16,8 +16,11 @@ The current milestone is listed in the title of a release and is also visible in
 
 The repository currently contains a pre-alpha version in the master branch. This is because there is no stable version yet. Once version 1.0.0 has been released the master branch will contain stable releases and a development branch will be created to track the development version.
 
-> **Note for modders and players**
-> Pre-alpha builds are not ready to be used to develop mods. Testing is limited to individual features if they are noted to be ready for this.
+> **Note for modders**
+> Pre-alpha builds are not ready to be used to develop mods. Features are still being developed and are unfinished and buggy.
+
+> **Note for players and testers**
+> During pre-alpha development testing is limited to individual features if they are noted to be ready for this.
 
 ## Requirements
 
