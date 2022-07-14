@@ -1,4 +1,4 @@
-# **Note**: The Unified SDK is still in development and not ready for use beyond alpha testing and feedback.
+# **Note**: The Unified SDK is still in development and not ready for use beyond pre-alpha testing and feedback.
 
 The [[Half-Life Unified SDK|https://github.com/SamVanheer/halflife-unified-sdk]] is a project that provides an updated version of the Half-Life SDK, with full support for the expansion packs Opposing Force and Blue Shift as well as new features.
 
@@ -7,6 +7,17 @@ The [[Half-Life Unified SDK|https://github.com/SamVanheer/halflife-unified-sdk]]
 The SDK provides a CMake-based project structure with support for Visual Studio 2019 and 2022 on Windows and GCC 11 on Linux, as well as many bug fixes and improvements. Opposing Force and Blue Shift features have been integrated with code refactored to reduce the amount of code duplication.
 
 The goal of the Unified SDK is to allow modders to make mods based on these games, while providing bug fixes that could be applied to the official games as well in addition to bug fixes that would be a breaking change. A mod installation is also provided to allow players to play these games with all bug fixes applied.
+
+## Development process
+
+This project uses terms commonly used in software and game development to label development builds. See this article for more information about the stages that a game's development goes through: https://en.wikipedia.org/wiki/Video_game_development#Milestones
+
+The current milestone is listed in the title of a release and is also visible in-game in the project info overlay.
+
+The repository currently contains a pre-alpha version in the master branch. This is because there is no stable version yet. Once version 1.0.0 has been released the master branch will contain stable releases and a development branch will be created to track the development version.
+
+> **Note for modders and players**
+> Pre-alpha builds are not ready to be used to develop mods. Testing is limited to individual features if they are noted to be ready for this.
 
 ## Requirements
 
