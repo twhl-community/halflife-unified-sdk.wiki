@@ -2,8 +2,8 @@ The hud has a new element called project info.
 
 This element draws project information on the hud:
 
-<a href="https://i.imgur.com/7CqzMka.png">
-<img src="https://i.imgur.com/7CqzMka.png" width="800">
+<a href="https://i.imgur.com/omanjkd.png">
+<img src="https://i.imgur.com/omanjkd.png" width="800">
 </a>
 
 This hud element is drawn if the `cl_showprojectinfo` is set to `1`. A mod built with `HalfLife_RELEASE_TYPE` set to `Pre-Alpha` or `Alpha` will automatically have this element turned on to make it clear to players that this is a (pre-)alpha build, as well as to more easily capture relevant information in screenshots and videos.
