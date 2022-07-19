@@ -14,6 +14,10 @@ Next, install dotnet script as a global tool. This process is described here: ht
 
 You will need to enter the commands in a command prompt or terminal.
 
+> **Note:**
+> Since Visual Studio 2022 is the first 64 bit version of Visual Studio the `PATH` environment variable is modified to point to the 64 bit version of .NET. If you encounter problems adding dotnet script as a tool, check to see if the variable contains the paths to both the 32 bit (`C:\Program Files (x86)\dotnet\`) and 64 bit (`C:\Program Files\dotnet\`) versions of .NET. If so, remove the 32 bit version.
+> See this article for more information: https://developercommunity.visualstudio.com/t/installing-vs2022-breaks-dotnet-tool/1575432
+
 ## Using dotnet script
 
 To run a script using dotnet script, open a command prompt or terminal and enter this command:
