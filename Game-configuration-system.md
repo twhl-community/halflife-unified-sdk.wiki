@@ -94,7 +94,7 @@ Available in all files.
 
 This section is used to specify a global model replacement file.
 
-If multiple files are specified then duplicate entries will be overwritten with the last provided replacement.
+Only one global model replacement file may be used in a map.
 
 Available in server and map configuration files.
 
