@@ -108,6 +108,42 @@ Available in server and map configuration files.
 
 * [[Replacement map system|Replacement-map-system]]
 
+## GlobalSentenceReplacement
+
+This section is used to specify a global sentence replacement file.
+
+Only one global sentence replacement file may be used in a map.
+
+Available in server and map configuration files.
+
+### Properties
+
+| Name | Type | Purpose |
+| --- | --- | --- |
+| FileName | string | Relative path to the replacement file |
+
+### See Also
+
+* [[Replacement map system|Replacement-map-system]]
+
+## GlobalSoundReplacement
+
+This section is used to specify a global sound replacement file.
+
+Only one global sound replacement file may be used in a map.
+
+Available in server and map configuration files.
+
+### Properties
+
+| Name | Type | Purpose |
+| --- | --- | --- |
+| FileName | string | Relative path to the replacement file |
+
+### See Also
+
+* [[Replacement map system|Replacement-map-system]]
+
 ## HudColor
 
 This section is used to specify a custom hud color for players to use.
