@@ -8,6 +8,7 @@ TODO: add all changes here
 * Removed duplicate conditions in zombie and gonome code. [#308](https://github.com/SamVanheer/halflife-unified-sdk/pull/308)
 * item_generic: added spawnflag to make a entity solid and based on mins/maxs [#307](https://github.com/SamVanheer/halflife-unified-sdk/pull/307) and [#300](https://github.com/SamVanheer/halflife-unified-sdk/issues/300) (Thanks SmileyAG)
 * Handle null or empty strings specially in UTIL_PrecacheModel, don't precache grenade model if it's null [#352](https://github.com/SamVanheer/halflife-unified-sdk/issues/352), [#353](https://github.com/SamVanheer/halflife-unified-sdk/pull/353) and [#354](https://github.com/SamVanheer/halflife-unified-sdk/pull/354) (Thanks [BryanHaley](https://github.com/BryanHaley))
+* Added helper commands for debugging maps [#288](https://github.com/SamVanheer/halflife-unified-sdk/issues/288)
 
 # Notes
 
