@@ -20,7 +20,8 @@
 * Scripts
     * [[MapCfgGenerator|Script-MapCfgGenerator]]
 * Features
-    * [[Hud Project info|Hud-Project-info]]
+    * [[Hud Project Info|Hud-Project-info]]
+    * [[Hud Entity Info|Hud-Entity-Info]]
     * [[String pool|String-pool]]
     * [[Logging system|Logging-system]]
     * [[JSON system|JSON-System]]
