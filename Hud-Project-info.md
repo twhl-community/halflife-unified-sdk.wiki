@@ -6,7 +6,7 @@ This element draws project information on the hud:
 <img src="https://i.imgur.com/omanjkd.png" width="800">
 </a>
 
-This hud element is drawn if the `cl_showprojectinfo` is set to `1`. A mod built with `HalfLife_RELEASE_TYPE` set to `Pre-Alpha` or `Alpha` will automatically have this element turned on to make it clear to players that this is a (pre-)alpha build, as well as to more easily capture relevant information in screenshots and videos.
+This hud element is drawn if the `cl_showprojectinfo` cvar is set to `1`. A mod built with `HalfLife_RELEASE_TYPE` set to `Pre-Alpha` or `Alpha` will automatically have this element turned on to make it clear to players that this is a (pre-)alpha build, as well as to more easily capture relevant information in screenshots and videos.
 
 > **Note**
 > If you are playing a (pre-)alpha build, please do not turn off this information if you are reporting issues. This information is required to help identify problems.
