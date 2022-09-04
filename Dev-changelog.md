@@ -9,6 +9,7 @@ TODO: add all changes here
 * item_generic: added spawnflag to make a entity solid and based on mins/maxs [#307](https://github.com/SamVanheer/halflife-unified-sdk/pull/307) and [#300](https://github.com/SamVanheer/halflife-unified-sdk/issues/300) (Thanks SmileyAG)
 * Handle null or empty strings specially in UTIL_PrecacheModel, don't precache grenade model if it's null [#352](https://github.com/SamVanheer/halflife-unified-sdk/issues/352), [#353](https://github.com/SamVanheer/halflife-unified-sdk/pull/353) and [#354](https://github.com/SamVanheer/halflife-unified-sdk/pull/354) (Thanks [BryanHaley](https://github.com/BryanHaley))
 * Added helper commands for debugging maps [#288](https://github.com/SamVanheer/halflife-unified-sdk/issues/288) (Thanks [JoelTroch](https://github.com/JoelTroch))
+* Renamed UTIL dtos1 - 4 [#370](https://github.com/SamVanheer/halflife-unified-sdk/pull/370) (Thanks [hammermaps](https://github.com/hammermaps))
 
 # Notes
 
