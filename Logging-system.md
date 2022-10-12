@@ -44,6 +44,13 @@ From most to least verbose:
 | skill | See [[Skill-configuration-system]] |
 | sound | Logs diagnostics, warnings and errors that occur during sound playback |
 
+# Error handling
+
+If an error occurs during logging an error message will be printed:
+> [sv|cl] [spdlog] [error]: &lt;error message&gt;
+
+This should only happen if a mistake was made in the game's C++ code. A developer should investigate these errors and fix them.
+
 # Configuration file syntax
 
 `cfg/logging.json` is a JSON file containing settings for loggers and file logging.
