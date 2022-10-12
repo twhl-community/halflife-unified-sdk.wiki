@@ -26,6 +26,24 @@ From most to least verbose:
 * critical
 * off
 
+# List of loggers
+
+| Name | Purpose |
+| --- | --- |
+| angelscript | See [[Angelscript-scripting-support]] |
+| conditional_evaluation | See [[Angelscript-scripting-support#conditional-evaluation-api]] |
+| cvar | See [[Console-command-system]] |
+| entities.io | Logs entity I/O related to target and killtarget |
+| gamecfg | See [[Game-configuration-system]] |
+| json | See [[JSON-System]] |
+| logging | See above |
+| nodegraph | Logs node graph debug output. Will spew much output in trace mode |
+| replacementmap | See [[Replacement-map-system]] |
+| saverestore | Logs errors that occur during saving and loading |
+| sentences | Logs diagnostics, warnings and errors that occur during `sentences.txt` file loading |
+| skill | See [[Skill-configuration-system]] |
+| sound | Logs diagnostics, warnings and errors that occur during sound playback |
+
 # Configuration file syntax
 
 `cfg/logging.json` is a JSON file containing settings for loggers and file logging.
