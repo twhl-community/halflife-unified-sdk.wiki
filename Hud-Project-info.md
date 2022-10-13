@@ -27,6 +27,3 @@ Information pertaining to the client and server is provided for both.
 * If the client is a (pre-)alpha build an additional line will read: `WIP build not suited for use (testing only)`
 * If the client and server versions do not match an additional line will read: `Warning: Client and server versions do not match`
 * If the client and server commit hashes do not match an additional line will read: `Warning: Client and server builds do not match`
-
-> **Note**
-> When making a new build, re-run CMake generation to force the ProjectInfo.h header to be updated with up-to-date information.
