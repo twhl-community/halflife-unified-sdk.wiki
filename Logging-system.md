@@ -31,7 +31,7 @@ From most to least verbose:
 | Name | Purpose |
 | --- | --- |
 | angelscript | See [[Angelscript-scripting-support]] |
-| assert | In debug builds this logs debug assertion messages |
+| assert | In debug builds this logs debug assertion messages using the `critical` level |
 | conditional_evaluation | See [[Angelscript-scripting-support#conditional-evaluation-api]] |
 | cvar | See [[Console-command-system]] |
 | ent | Logs general entity info |
