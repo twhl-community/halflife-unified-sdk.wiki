@@ -31,10 +31,16 @@ From most to least verbose:
 | Name | Purpose |
 | --- | --- |
 | angelscript | See [[Angelscript-scripting-support]] |
+| assert | In debug builds this logs debug assertion messages |
 | conditional_evaluation | See [[Angelscript-scripting-support#conditional-evaluation-api]] |
 | cvar | See [[Console-command-system]] |
-| entities.io | Logs entity I/O related to target and killtarget |
+| ent | Logs general entity info |
+| ent.ai | Logs NPC info |
+| ent.ai.script | Logs NPC scripted behavior info (`scripted_sequence`, `aiscripted_sequence` & `scripted_sentence`) |
+| ent.io | Logs entity I/O related to target and killtarget |
+| ent.weapons | Logs weapon state info |
 | gamecfg | See [[Game-configuration-system]] |
+| gamerules | Logs game mode events. This includes log output that was previously routed to the server log file |
 | json | See [[JSON-System]] |
 | logging | See above |
 | nodegraph | Logs node graph debug output. Will spew much output in trace mode |
@@ -156,6 +162,18 @@ Syntax: `log_setlevel logger_name [log_level]`
 
 When executed with only the logger name the current log level is printed.
 When executed with the log level it will set the logger's log level to that level.
+
+## log_setalllevels
+
+Syntax: `log_setalllevels log_level`
+
+Sets all loggers to use the given log level.
+
+## log_setentlevels
+
+Syntax: `log_setentlevels log_level`
+
+Sets all loggers with the `ent` prefix as well as `nodegraph`, `saverestore`, `gamerules` and `voice` to the given log level. This is the functional equivalent of the `developer` cvar as it affects all log output that was previously affected by that cvar.
 
 ## log_file
 
